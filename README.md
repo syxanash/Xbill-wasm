@@ -1,4 +1,5 @@
 # XBill 2.1
+WASM port by Opus 5.6
 
 Welcome to xbill...
 -------------------
@@ -59,7 +60,7 @@ Compile
 - `./configure --enable-gtk`
 - `make`
 
-WebAssembly port
+WebAssembly port (by Opus 5.6)
 ----------------
 
 XBill also runs in the browser. The original C code is compiled to
