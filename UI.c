@@ -134,7 +134,7 @@ UI_make_dialogs(Picture *logo, Picture *icon, Picture *about) {
 	dialog_strings[DIALOG_QUITGAME] = quit_dialog_str;
 	dialog_strings[DIALOG_STORY] = story_dialog_str;
 	dialog_strings[DIALOG_RULES] = rules_dialog_str;
-	dialog_strings[DIALOG_ABOUT] = NULL;
+	dialog_strings[DIALOG_ABOUT] = portedby_about_dialog_str;
 	dialog_strings[DIALOG_SCORE] = NULL;
 	dialog_strings[DIALOG_ENDGAME] = endgame_dialog_str;
 	dialog_strings[DIALOG_ENTERNAME] = entername_dialog_str;

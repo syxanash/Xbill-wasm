@@ -60,6 +60,9 @@ We apologize for the inconvenience."
 
 #define entername_dialog_str "You earned a high score.\nEnter your name:"
 
+#define portedby_about_dialog_str \
+"Ported to WebAssembly using Opus 5.6\n\
+github.com/syxanash/xbill-wasm"
 
 /*
  * Menus
